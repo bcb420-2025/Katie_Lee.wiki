@@ -24,8 +24,8 @@ docker build . -t my-docker:1.0
 ```
 <img width="794" alt="Screenshot 2025-01-13 at 2 47 36 AM" src="https://github.com/user-attachments/assets/c167198e-7f52-486c-be2c-41f953a40444" /> <br>
 * The new Docker image now appears in the Docker Desktop App. 
-* For next time, to be consistent with BCB420's Docker image, name the file as `katfishy/my-docker`
-* **Kept having errors** when trying to create image without the `.` in build command, so remember to add that as it specifies that the dockerfile is in the current directory.
+> * For next time, to be consistent with BCB420's Docker image, name the file as `katfishy/my-docker`
+> * **Kept having errors** when trying to create image without the `.` in build command, so remember to add that as it specifies that the dockerfile is in the current directory.
 
 ## Creating Docker Container
 Use the same command from [Entry 1](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%231:-Account-Setup-and-Docker-Download#creating-new-image-and-container), and modify it so it runs the new Docker image. Run this in Terminal.
