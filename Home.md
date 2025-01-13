@@ -8,5 +8,5 @@ Welcome to the Katie_Lee wiki!
 **Interests and Hobbies:** gaming, baking, painting, anything pink
 
 ## Journal Entries:
-[1. Account Setup and Docker Download](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%231:-Account-Setup-and-Docker-Download#creating-new-image-and-container)
-[2. Creating my own Dockerfile](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%232:-Creating-my-own-Dockerfile)
+1. [Account Setup and Docker Download](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%231:-Account-Setup-and-Docker-Download#creating-new-image-and-container)
+2. [Creating my own Dockerfile](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%232:-Creating-my-own-Dockerfile)
