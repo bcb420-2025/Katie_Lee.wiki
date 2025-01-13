@@ -15,3 +15,5 @@ I made sure to add '-arm64' at the end because my laptop uses the M1 chip.
 * The command resulted in the following output: <br>
 <img width="576" alt="Screenshot 2025-01-12 at 11 59 08 PM" src="https://github.com/user-attachments/assets/3e9a95c5-265b-41b2-b17c-5ccaafb2903d" /> <br>
 * When running `http://localhost:8787/` from Docker for this assignment, don't forget that username is rstudio and password is changeit.
+* Image of localhost:8787 opened on web browser after logging in:
+<img width="1430" alt="Screenshot 2025-01-13 at 12 07 23 AM" src="https://github.com/user-attachments/assets/d781db81-2623-4420-9a6b-e24471f44982" />
