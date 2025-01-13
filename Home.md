@@ -1,4 +1,4 @@
-Welcome to the Katie_Lee wiki!
+_Hello, welcome to my wiki!_ 🌸
 
 ## Introduction
 
