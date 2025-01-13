@@ -9,8 +9,9 @@
 
 ### Creating New Image and Container
 * I ran this container in terminal, in the BCB420 directory: <br>
-`docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
-` <br>
+```
+docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
+```
 I made sure to add '-arm64' at the end because my laptop uses the M1 chip.
 * The command resulted in the following output: <br>
 <img width="576" alt="Screenshot 2025-01-12 at 11 59 08 PM" src="https://github.com/user-attachments/assets/3e9a95c5-265b-41b2-b17c-5ccaafb2903d" /> <br>
