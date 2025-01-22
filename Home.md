@@ -10,3 +10,4 @@ _Hello, welcome to my wiki!_ 🌸
 ## Journal Entries
 1. [Account Setup and Docker Download](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%231:-Account-Setup-and-Docker-Download#creating-new-image-and-container)
 2. [Creating my own Dockerfile](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%232:-Creating-my-own-Dockerfile)
+3. [Bioinformatics Prep Exercises](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%233:-Bioinfo-prep-exercises)
