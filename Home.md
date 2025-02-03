@@ -1,4 +1,5 @@
 _Hello, welcome to my wiki!_ 🌸
+![](https://i.gifer.com/JYEx.gif)
 
 ## Introduction
 
