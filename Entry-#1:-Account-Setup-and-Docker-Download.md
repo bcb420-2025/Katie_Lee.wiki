@@ -3,11 +3,11 @@
 2. Download Docker 
 3. Create new image and container from BCB420 Dockerfile
 ***
-### Downloading Docker
+### 1.1 Downloading Docker
 * Required me to update Mac OS system: I haven't updated my Macbook ever since I bought it, so Docker did not support my current version.
 * Connected Docker to GitHub account
 
-### Creating New Image and Container
+### 1.2 Creating New Image and Container
 * I ran this container in terminal, in the BCB420 directory: <br>
 ```
 docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
