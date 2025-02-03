@@ -1,6 +1,6 @@
 ## Objectives
 
-## 4.1 Notes from lectures
+## 4.1 Lecture Notes
 ### Gene Expression Data
 - There are different types of gene expression (microarray, RNASeq, protein expression, etc.)
 - Recommended to use **Bulk RNASeq** expression data because it is easier to process
