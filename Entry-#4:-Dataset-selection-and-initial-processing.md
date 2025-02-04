@@ -1,4 +1,5 @@
 ## Objectives
+- Find an interesting and informative dataset to use for Assignment 1
 
 ## 4.1 Lecture Notes
 ### Gene Expression Data
