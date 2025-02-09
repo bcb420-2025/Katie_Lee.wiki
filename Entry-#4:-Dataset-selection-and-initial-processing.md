@@ -31,6 +31,11 @@ While searching for the dataset using the GEOquery package, I noticed that there
 [1] "GSE189263_tpm_of_25_samples.txt.gz"
 ```
 Because there was only one file, I simplified the code provided from the lecture, so it doesn't include any unneccessary iteratives.
+
+* File contains 31019 rows and 26 columns (1 for title, 25 for samples)
+* Rows are gene names
+* Columns are samples - 5 **control**, 5 **patient**, 5 **healthy **with first dose, 5 **healthy **with second dose, 5 **healthy **with third dose)
+
 ### 4.3.2 Cleaning the Data
 ### 4.3.3 Normalizing the Data
 
