@@ -11,7 +11,7 @@
 ### 4.1.2 Filters for GEO Search
 - Publication dates - if you are looking for more recent datasets, you can change this setting to 1 year
 - In additional filters, check **Supplementary files** and look for **TXT files**
-- Organism - homo sapiens
+- Organism - _homo sapiens_
 - Study Type - Expression profiling by high throughput sequencing
 - Sample count - can put minimum number (ex. 6)
 
