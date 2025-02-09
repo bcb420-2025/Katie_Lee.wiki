@@ -34,7 +34,7 @@ Because there was only one file, I simplified the code provided from the lecture
 
 * File contains 31019 rows and 26 columns (1 for title, 25 for samples)
 * Rows are gene names
-* Columns are samples - 5 **control**, 5 **patient**, 5 **healthy **with first dose, 5 **healthy **with second dose, 5 **healthy **with third dose)
+* Columns are samples - 5 **control**, 5 **patient**, 5 **healthy** with first dose, 5 **healthy** with second dose, 5 **healthy** with third dose)
 
 ### 4.3.2 Cleaning the Data
 ### 4.3.3 Normalizing the Data
