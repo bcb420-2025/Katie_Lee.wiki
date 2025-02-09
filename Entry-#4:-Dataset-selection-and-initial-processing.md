@@ -16,10 +16,10 @@
 - Sample count - can put minimum number (ex. 6)
 
 ## 4.2 Choosing My Dataset
-I wanted to choose a dataset related to COVID-19 because it was a major event that still has many ongoing studies. Following the recommended filters from the lectures and adding `Covid` as an additional search parameters, I stumbled across many datasets on GEO. However, I noticed that many of these datasets **were not associated** with any papers, which was a problem for me since I wanted to read through their methods and results for this assignment. One quick way for me to find one with an associated paper without clicking on each individually is to see if each piece of result had a small button for `PubMed` right under, so I can quickly scroll past those that don't.\
+I wanted to choose a dataset related to COVID-19 because it was a major event that still has many ongoing studies. Following the recommended filters from the lectures and adding `Covid` as an additional search parameter, I stumbled across many datasets on GEO. However, I noticed that many of these datasets **were not associated** with any papers, which was a problem for me since I wanted to read through their methods and results for this assignment. One quick way for me to find one with an associated paper without clicking on each individually is to see if each piece of result had a small button for `PubMed` right under, so I can quickly scroll past those that don't.\
 \
-I found a paper related to effects of COVID-19 on women, and I found that interesting because I suffered from COVID in the past. The paper was published recently, used high throughput sequencing, and had a decent amount of sample counts. 
+I found a paper related to COVID-19 vaccines, which was interesting because the major COVID vaccines are mRNA vaccines, rather than inactivated. The paper was published recently, used high throughput sequencing, and had a decent amount of sample counts. 
 
 ### 4.2.1 Links to Dataset
-- [GEO: GSE262861](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262861)
-- [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9624514/)
+- [GEO: GSE189263](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189263)]
+- [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8851474/)
