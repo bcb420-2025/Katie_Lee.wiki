@@ -1,5 +1,6 @@
 ## Objectives
 - Find an interesting and informative dataset to use for Assignment 1
+- Clean and normalize the downloaded dataset
 
 ## 4.1 Choosing My Dataset
 ### 4.1.1 Filters applied
