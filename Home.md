@@ -13,3 +13,4 @@ _Hello, welcome to my wiki!_ 🌸
 2. [Creating my own Dockerfile](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%232:-Creating-my-own-Dockerfile)
 3. [Bioinformatics Prep Exercises](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%233:-Bioinfo-prep-exercises)
 4. [RNASeq Data Notes](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%234:-RNASeq-Data-Notes)
+5. [Dataset selection and initial processing](https://github.com/bcb420-2025/Katie_Lee/wiki/Entry-%235:-Dataset-selection-and-initial-processing)
