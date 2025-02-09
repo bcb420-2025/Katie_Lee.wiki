@@ -21,5 +21,5 @@ I wanted to choose a dataset related to COVID-19 because it was a major event th
 I found a paper related to COVID-19 vaccines, which was interesting because the major COVID vaccines are mRNA vaccines, rather than inactivated. The paper was published recently, used high throughput sequencing, and had a decent amount of sample counts. 
 
 ### 4.2.1 Links to Dataset
-- [GEO: GSE189263(https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189263)]
+- [GEO: GSE189263](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189263)
 - [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8851474/)
